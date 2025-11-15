@@ -11,7 +11,7 @@
    </rect>
   </property>
   <property name="windowTitle">
-   <string>MainWindow</string>
+   <string>Widgets Game RPG</string>
   </property>
   <widget class="QWidget" name="centralwidget">
    <layout class="QGridLayout" name="gridLayout">
@@ -97,7 +97,7 @@
        </size>
       </property>
       <property name="currentIndex">
-       <number>2</number>
+       <number>1</number>
       </property>
       <widget class="QWidget" name="pInfo">
        <layout class="QVBoxLayout" name="verticalLayout_2">
@@ -129,7 +129,7 @@ li.checked::marker { content: &quot;\2612&quot;; }
          <enum>QLayout::SizeConstraint::SetMinimumSize</enum>
         </property>
         <item>
-         <widget class="QPushButton" name="pushButton_5">
+         <widget class="QPushButton" name="bStartGame">
           <property name="maximumSize">
            <size>
             <width>16777215</width>
@@ -148,7 +148,7 @@ li.checked::marker { content: &quot;\2612&quot;; }
          </widget>
         </item>
         <item>
-         <widget class="QPushButton" name="pushButton_6">
+         <widget class="QPushButton" name="bLoadGame">
           <property name="maximumSize">
            <size>
             <width>16777215</width>

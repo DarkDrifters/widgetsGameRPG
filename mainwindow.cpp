@@ -20,9 +20,8 @@ void MainWindow::on_bInfo_clicked() {
         ui->mainMenue->setCurrentIndex(0);
     }
 }
-//Вкладка играть
-void MainWindow::on_bGame_clicked()
-{
+// Вкладка играть
+void MainWindow::on_bGame_clicked() {
     if (ui->mainMenue->isVisible() && ui->mainMenue->currentIndex() == 1) {
         ui->mainMenue->setVisible(false);
     } else {
@@ -30,9 +29,8 @@ void MainWindow::on_bGame_clicked()
         ui->mainMenue->setCurrentIndex(1);
     }
 }
-//Вкладка настройки
-void MainWindow::on_bSetttings_clicked()
-{
+// Вкладка настройки
+void MainWindow::on_bSetttings_clicked() {
     if (ui->mainMenue->isVisible() && ui->mainMenue->currentIndex() == 2) {
         ui->mainMenue->setVisible(false);
     } else {
@@ -40,4 +38,9 @@ void MainWindow::on_bSetttings_clicked()
         ui->mainMenue->setCurrentIndex(2);
     }
 }
-
+// Начать новую игру
+void MainWindow::on_bStartGame_clicked() {
+    //Открытие создания персонажа
+    playerNew = new PlayerCreate(this);
+    playerNew->show();
+}

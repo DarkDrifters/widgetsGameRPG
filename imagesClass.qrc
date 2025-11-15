@@ -1,0 +1,11 @@
+<RCC>
+    <qresource prefix="/warrion">
+        <file>images/Warrior.jpg</file>
+    </qresource>
+    <qresource prefix="/wizzard">
+        <file>images/Wizard.jpg</file>
+    </qresource>
+    <qresource prefix="/archer">
+        <file>images/Archer.jpg</file>
+    </qresource>
+</RCC>

@@ -7,18 +7,32 @@ CONFIG += c++17
 # You can make your code fail to compile if it uses deprecated APIs.
 # In order to do so, uncomment the following line.
 #DEFINES += QT_DISABLE_DEPRECATED_BEFORE=0x060000    # disables all the APIs deprecated before Qt 6.0.0
+INCLUDEPATH += /usr/include/KF6
+INCLUDEPATH += /usr/include/KF6/KWidgetsAddons
+LIBS += -lKF6WidgetsAddons
 
 SOURCES += \
     main.cpp \
-    mainwindow.cpp
+    mainwindow.cpp \
+    playercreate.cpp
 
 HEADERS += \
-    mainwindow.h
+    mainwindow.h \
+    playercreate.h
 
 FORMS += \
-    mainwindow.ui
+    mainwindow.ui \
+    playercreate.ui
 
 # Default rules for deployment.
 qnx: target.path = /tmp/$${TARGET}/bin
 else: unix:!android: target.path = /opt/$${TARGET}/bin
 !isEmpty(target.path): INSTALLS += target
+
+DISTFILES += \
+    images/Archer.jpg \
+    images/Warrior.jpg \
+    images/Wizard.jpg
+
+RESOURCES += \
+    imagesClass.qrc
