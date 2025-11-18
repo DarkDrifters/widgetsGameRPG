@@ -2,6 +2,7 @@
 #define PLAYERCREATE_H
 
 #include <QMainWindow>
+#include <elementsstate.h>
 
 
 namespace Ui {
@@ -27,6 +28,9 @@ private slots:
 
 private:
     Ui::PlayerCreate *ui;
+    QString pClass;
+    //Название статусов
+    const QString namesState[6]{"Сила","Ловкость","Телосложение","Интеллект","Мудрость","Харизма"};
 };
 
 #endif // PLAYERCREATE_H

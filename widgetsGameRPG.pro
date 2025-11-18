@@ -12,11 +12,13 @@ INCLUDEPATH += /usr/include/KF6/KWidgetsAddons
 LIBS += -lKF6WidgetsAddons
 
 SOURCES += \
+    elementsstate.cpp \
     main.cpp \
     mainwindow.cpp \
     playercreate.cpp
 
 HEADERS += \
+    elementsstate.h \
     mainwindow.h \
     playercreate.h
 
